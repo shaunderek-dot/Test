@@ -1,0 +1,25 @@
+# Compiled output
+out/
+build/
+target/
+bin/
+*.class
+
+# Secrets and local config (never upload these)
+.env
+.env.*
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
